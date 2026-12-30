@@ -62,5 +62,12 @@ In addition to the notes in `Code` tab, I have some notes in the `Issue` tab (th
 * [Paper](paper/)
   * [How to read scientific papers](paper/how_to_read_scientific_papers.md)
 
+* [macOS configuration](macos/)
+  * [Homebrew packages](macos/Brewfile)
+  * [Zsh](macos/.zshrc)
+  * [Neovim](macos/nvim/init.lua)
+  * [tmux](macos/.tmux.conf)
+  * [Starship](macos/starship.toml)
+
 * Quick Notes
   * To reduce the cache size of Intelli in VSCode, search `C_Cpp: Intelli Sense Cache Size` and edit to 1024
